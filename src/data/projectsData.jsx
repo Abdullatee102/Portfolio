@@ -42,7 +42,7 @@ export const blockchainProjects = [
     category: "Blockchain / Web3",
     categoryGroup: "blockchain",
     description: "A trustless peer-to-peer crypto escrow application designed for students to securely transact for services, freelance tasks, and merchandise with zero centralized intermediaries.",
-    tech: ["Solidity", "Foundry", "React", "TypeScript", "Vite", "Wagmi", "Viem", "Reown AppKit", "Tailwind CSS"],
+    tech: ["Solidity", "Foundry", "React", "TypeScript", "Wagmi", "Viem", "Reown AppKit", "Tailwind CSS"],
     status: "Live on BotChain",
     github: "https://github.com/Abdullatee102/StudentPay",
     live: "https://student-pay-drik.vercel.app",
