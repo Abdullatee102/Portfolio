@@ -66,7 +66,7 @@ export const mobileProjects = [
     tech: ["React Native", "Expo", "TypeScript", "Zustand"],
     status: "Active",
     github: "https://github.com/Abdullatee102/CodeAlpha_QuizApp",
-    apk: "https://expo.dev/artifacts/eas/0pz74YA1Ak0K17qw-FK2ZgvpFsA8lXzbEuziuezXQt0.apk",
+    apk: "https://expo.dev/artifacts/eas/HWAVWJ5mii8f1o0uCceGTGyK4d3A6DecLaWd4Bgsc1M.apk",
     image: "/quiz.jpeg",
     imageAlt: "BrainBuzz Mobile Academic Assessment App Screenshot",
     imageMetadata: {
