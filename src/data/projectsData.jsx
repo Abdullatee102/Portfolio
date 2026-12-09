@@ -63,7 +63,7 @@ export const mobileProjects = [
     category: "Mobile Application",
     categoryGroup: "mobile",
     description: "A mobile academic assessment application providing timed CBT practice, interactive answering interfaces, score tracking, achievements, and notifications.",
-    tech: ["React Native", "Expo", "JavaScript", "MMKV"],
+    tech: ["React Native", "Expo", "JavaScript", "MMKV", "TanStack Query"],
     status: "Active",
     github: "https://github.com/Abdullatee102/CodeAlpha_QuizApp",
     apk: "https://expo.dev/artifacts/eas/HWAVWJ5mii8f1o0uCceGTGyK4d3A6DecLaWd4Bgsc1M.apk",
